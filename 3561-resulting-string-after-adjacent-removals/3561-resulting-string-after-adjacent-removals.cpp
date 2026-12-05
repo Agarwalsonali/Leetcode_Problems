@@ -2,8 +2,7 @@ class Solution {
 public:
 
     bool check(char &a, char &b){           //check if they are consecutive or not
-        int diff=a-b;
-        if(diff<0) diff=-diff;
+        int diff=abs(a-b);
         return diff==1 || diff==25;
     }
 
