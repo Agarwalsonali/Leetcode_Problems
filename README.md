@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/0031-next-permutation) |
 | [1202-smallest-string-with-swaps](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/1992-find-all-groups-of-farmland) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/0031-next-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/Agarwalsonali/Leetcode_Problems/tree/master/3983-subsequence-after-one-replacement) |
